@@ -14,6 +14,13 @@ def load_data():
     return pd.read_csv("surveylearn4.csv")
 
 df = load_data()
+st.subheader("Explore Survey Data")
 
+countries = sorted(df["Country"].dropna().unique())
+
+selected_countries = st.multiselect(
+    "Select Country",
+    countries
+)
 st.subheader("Dataset Preview")
 st.dataframe(df.head())
