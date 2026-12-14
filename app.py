@@ -22,5 +22,22 @@ selected_countries = st.multiselect(
     "Select Country",
     countries
 )
-st.subheader("Dataset Preview")
+if selected_countries:
+    filtered_df = df[df["Country"].isin(selected_countries)]
+else:
+    filtered_df = df
+    st.subheader("Filter by Work Setting")
+
+work_settings = sorted(df["WorkSetting"].dropna().unique())
+
+selected_work_settings = st.multiselect(
+    "Select Work Setting",
+    work_settings
+)
+st.subheader("Filtered  Dataset Preview")
 st.dataframe(df.head())
+st.subheader("Country-wise Developer Distribution")
+
+country_counts = filtered_df["Country"].value_counts()
+
+st.bar_chart(country_counts)
