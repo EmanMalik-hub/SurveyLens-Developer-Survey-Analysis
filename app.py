@@ -152,6 +152,4 @@ if st.button("Predict Employment"):
 
     st.success(f"Predicted Employment Status: {prediction[0]}")
 
-    st.success(
-        f"Predicted Employment Status: {prediction[0]}"
-    )
+   
