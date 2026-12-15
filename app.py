@@ -56,11 +56,9 @@ education = st.selectbox(
     "Select Education",
     df["Education"].dropna().unique()
 )
-age = st.number_input(
-    "Enter Age",
-    min_value=18,
-    max_value=100,
-    value=25
+age = st.selectbox(
+    "Select Age Group",
+    encoder.categories_[1][:-1]
 )
 workexp = st.number_input(
     "Enter Work Experience (Years)",
