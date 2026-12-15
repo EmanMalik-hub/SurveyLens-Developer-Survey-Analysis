@@ -50,3 +50,25 @@ import joblib
 
 model = joblib.load("survey_model.pkl")
 encoder = joblib.load("survey_encoder.pkl")
+st.subheader("Employment Prediction")
+
+education = st.selectbox(
+    "Select Education",
+    df["Education"].dropna().unique()
+)
+age = st.number_input(
+    "Enter Age",
+    min_value=18,
+    max_value=100,
+    value=25
+)
+workexp = st.number_input(
+    "Enter Work Experience (Years)",
+    min_value=0.0,
+    max_value=60.0,
+    value=12.0
+)
+work_setting = st.selectbox(
+    "Select Work Setting",
+    df["WorkSetting"].dropna().unique()
+)nnnnnnnnnn
