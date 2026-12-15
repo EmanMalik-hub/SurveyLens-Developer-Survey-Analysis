@@ -48,8 +48,8 @@ country_counts = filtered_df["Country"].value_counts()
 st.bar_chart(country_counts)
 import joblib
 
-#model = joblib.load("survey_model.pkl")
-#encoder = joblib.load("survey_encoder.pkl")
+model = joblib.load("survey_model.pkl")
+encoder = joblib.load("survey_encoder.pkl")
 st.subheader("Employment Prediction")
 
 education = st.selectbox(
