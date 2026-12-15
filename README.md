@@ -1,84 +1,76 @@
+
+SurveyLens: Public Survey & Opinion Data Explorer
+
 Project Overview
 
-SurveyLens is a Data Analysis project focused on exploring the Stack Overflow Developer Survey dataset. The project uses Python-based data analysis techniques to understand developer demographics, educational backgrounds, employment patterns, work experience, and compensation trends.
+SurveyLens is an interactive Streamlit dashboard that explores the Stack Overflow Developer Survey 2026.
 
-The goal is to extract meaningful insights from survey responses through data exploration and visualization.
- Objectives
+Dataset Overview
 
-- Explore and understand the developer survey dataset.
-- Analyze missing values and data quality.
-- Examine developer education levels and age groups.
-- Explore employment status and work experience.
-- Investigate yearly compensation patterns.
-- Create visualizations to communicate important findings.
+Total Rows: 30,903
 
- Tools & Technologies
+Total Columns: 212
 
-- Python
-- Pandas
-- Matplotlib
-- Google Colab
-- Git & GitHub
+Features
 
- Project Workflow
+Dataset overview
 
-1. Dataset Loading
-2. Data Inspection
-3. Missing Values Analysis
-4. Numerical Data Analysis
-5. Categorical Data Analysis
-6. Data Visualization
-7. Key Findings and Insights
+Country selection filter
 
-## Key Findings
+Work setting filter
 
-- The 24–35 age group represents the largest age category in the analyzed dataset.
-- Bachelor's degree holders represent approximately 40.30% of respondents.
-- Master's degree holders represent approximately 25.97% of respondents.
-- Employment categories were explored to understand developers' working status.
-- Several dataset columns contain missing values.
-- Compensation data was explored to identify salary distribution and extreme values.
- Visualizations
+Filtered dataset preview
 
-The project includes visual analysis of:
+Country-wise developer distribution chart
 
-- Missing Values Distribution
-- Education Level Distribution
-- Developer Age Distribution
-- Employment Status
-- Work Experience Distribution
-- Yearly Compensation Distribution
+Employment prediction using Machine Learning
 
- Dataset
+Machine Learning
 
-**Source:** Stack Overflow Developer Survey
+The project uses a Logistic Regression model and One-Hot Encoding to predict employment status based on:
 
-Official website: https://survey.stackoverflow.co/
+Education
 
-Please refer to the original dataset documentation and licensing terms before reusing the data.
+Age
 
- How to Run
+Work Experience
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/EmanMalik-hub/SurveyLens-Developer-Survey-Analysis.git
-   ```
-2. Open the notebook in Google Colab or Jupyter Notebook.
-3. Install the required libraries:
-   ```bash
-   pip install pandas matplotlib
-   ```
-4. Load the dataset and run the notebook cells.
+Work Setting
 
-Project Status
+Technologies Used
 
-Completed initial exploratory data analysis (EDA). Further analysis and improvements may be added.
+Python
 
- Author
+Pandas
 
-Eman Malik
+Streamlit
 
-Aspiring AI Engineer | Data Science & Machine Learning Enthusiast
+Scikit-learn
 
-GitHub: https://github.com/EmanMalik-hub
-:::
+Joblib
+
+SciPy
+
+Project Files
+
+app.py – Streamlit application
+
+survey_model.pkl – Trained ML model
+
+survey_encoder.pkl – One-Hot Encoder
+
+requirements.txt – Project dependencies
+
+Dataset files – Survey data
+
+Live Dashboard
+
+Open SurveyLens Dashboard
+
+GitHub Repository
+
+https://github.com/EmanMalik-hub/SurveyLens-Developer-Survey-Analysis
+
+Conclusion
+
+SurveyLens provides an interactive way to explore developer survey data and demonstrates how Machine Learning can be integrated into a Streamlit dashboard.
