@@ -71,4 +71,4 @@ workexp = st.number_input(
 work_setting = st.selectbox(
     "Select Work Setting",
     df["WorkSetting"].dropna().unique()
-)nnnnnnnnnn
+)
