@@ -11,7 +11,7 @@ st.write("Total Rows: 30,903")
 st.write("Total Columns: 212")
 @st.cache_data
 def load_data():
-    return pd.read_csv("surveyclearn4.csv")
+    return pd.read_csv("surveyclearn4.csv", encoding="latin-1")
 
 df = load_data()
 st.subheader("Explore Survey Data")
