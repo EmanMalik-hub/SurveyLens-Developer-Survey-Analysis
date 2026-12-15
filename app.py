@@ -74,12 +74,10 @@ work_setting = st.selectbox(
 )
 if st.button("Predict Employment"):
     input_data = pd.DataFrame({
-        "Education": [education],
-        "Age": [age],
-        "WorkExp": [workexp],
-        "WorkSetting": [work_setting]
-    })
-
+    "Education": [education],
+    "Age": [age],
+    "WorkSetting": [work_setting]
+})
     encoded_data = encoder.transform(input_data)
     prediction = model.predict(encoded_data)
 
