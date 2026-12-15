@@ -34,8 +34,13 @@ selected_work_settings = st.multiselect(
     "Select Work Setting",
     work_settings
 )
-st.subheader("Filtered  Dataset Preview")
-st.dataframe(df.head())
+if selected_work_settings:
+    filtered_df = filtered_df[
+        filtered_df["WorkSetting"].isin(selected_work_settings)
+    ]
+
+st.subheader("Filtered Dataset Preview")
+st.dataframe(filtered_df.head())
 st.subheader("Country-wise Developer Distribution")
 
 country_counts = filtered_df["Country"].value_counts()
